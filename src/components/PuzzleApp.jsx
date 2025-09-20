@@ -252,12 +252,16 @@ const Header = ({ onNavigate }) => {
   );
 };
 
-const StatCard = ({ icon, title, value }) => {
+const StatCard = ({ icon, title, value, className = "" }) => {
   return (
-    <div className="bg-white/10 backdrop-blur-md rounded-xl p-4 text-center">
-      <div className="text-yellow-400 mb-2 flex justify-center">{icon}</div>
+    <div
+      className={`bg-white/10 backdrop-blur-md rounded-lg md:rounded-xl p-3 md:p-4 text-center ${className}`}
+    >
+      <div className="text-yellow-400 mb-1 md:mb-2 flex justify-center">
+        {icon}
+      </div>
       <h3 className="text-gray-300 text-xs font-medium mb-1">{title}</h3>
-      <p className="text-white text-lg font-bold">{value}</p>
+      <p className="text-white text-sm md:text-lg font-bold">{value}</p>
     </div>
   );
 };
